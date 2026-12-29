@@ -2,18 +2,19 @@
   
 <h2>👨‍💻 Information Technology Projects:</h2>
 <!--
-- <b>osTicket (Help Desk Ticketing System)</b>
-  - [osTicket: Prerequisites and Installation](https://github.com/JohnTorres5/osticket-prereqs)
-  - [osTicket: Post-Installation Configuration](https://github.com/JohnTorres5/post-install-config)
-  - [osTicket: Ticket Lifecycle Examples](https://github.com/JohnTorres5/ticket-lifecycle)
+**osTicket (Help Desk Ticketing System)**
+  * [osTicket: Prerequisites and Installation](https://github.com/JohnTorres5/osticket-prereqs)
+  * [osTicket: Post-Installation Configuration](https://github.com/JohnTorres5/post-install-config)
+  * [osTicket: Ticket Lifecycle Examples](https://github.com/JohnTorres5/ticket-lifecycle)
   -->
-- <b>Microsoft Azure</b>
-  <!-- - [Configuring On-premises Active Directory within Azure VMs](https://github.com/JohnTorres5/configure-ad) -->
-  - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/JohnTorres5/azure-network-protocols)
+  
+**Microsoft Azure**
+* [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/JohnTorres5/azure-network-protocols)
+<!-- * [Configuring On-premises Active Directory within Azure VMs](https://github.com/JohnTorres5/configure-ad) -->
 
-<h2>🎮 Game Development Projects:</h2>
-- [Zombie Survival](https://github.com/JohnTorres5/Jump-n-Run)
-- [Jump 'N' Run](https://github.com/JohnTorres5/Zombie-Survival)
+**🎮 Game Development Projects**
+* [Zombie Survival](https://github.com/JohnTorres5/Jump-n-Run)
+* [Jump 'N' Run](https://github.com/JohnTorres5/Zombie-Survival)
 
 <h2>🤳Connect with me:</h2>
 
